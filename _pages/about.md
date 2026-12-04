@@ -7,17 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am an Aerospace Engineering Researcher (M.S., San Diego State University) specializing in **Physics-Informed Neural Networks (PINNs)**, **Urban Air Mobility (UAM)**, **Guidance, Navigation & Control (GNC)**, and **Astrodynamics**.
-
-My work integrates governing physical laws into machine learning architectures to enable reliable 3D trajectory prediction, stochastic uncertainty quantification (UQ), and autonomous flight safety using high-fidelity simulation frameworks such as the **NASA Generic Urban Air Mobility (GUAM)** model. I also serve as an invited peer reviewer for the *Journal of Aerospace Information Systems (JAIS)*.
+Aerospace Engineering Researcher specializing in Guidance, Navigation and Control (GNC), Physics-Informed Neural Networks (PINNs), and Uncertainty Quantification (UQ) for Urban Air Mobility (UAM) and Autonomous vehicles. I develop physics-informed AI models to make autonomous systems (eVTOL) safer and more predictable in uncertain environments using high-fidelity simulation frameworks such as the **NASA Generic Urban Air Mobility (GUAM)** model. My work bridges scientific machine learning and safety-critical GNC. 
 
 ---
 
-### Research Highlights
-* **Physics-Informed Neural Networks for eVTOL / UAM:** Formulated and deployed PINN models for non-linear 3D trajectory forecasting and stochastic uncertainty quantification under atmospheric disturbances, achieving 95% tracking precision.
-* **Astrodynamics & Multi-Body Orbital Mechanics:** Investigated one-to-one resonant commensurabilities near the $L_1$ Lagrangian point in the photo-gravitational restricted three-body problem (R3BP) with spacecraft oblateness.
-* **Guidance, Navigation & Control (GNC):** Developed closed-loop powered descent guidance algorithms and state-space stability models in MATLAB/Simulink.
-
+### Research & Academic Highlights:
+* **First-author paper on PINNs for UAM in the Journal of Aerospace Information Systems (JAIS), 2026 and the AIAA Aviation Forum 2025.
+* **Invited reviewer for JAIS.
+  
 ---
 
 ### Publications

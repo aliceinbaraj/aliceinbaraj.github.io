@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Alice Inbaraj"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Aerospace Engineer"
+  location         : "San Diego, California"
+  employer         : "San Diego State University"
   uri              : # URL
   email            : "aliceinbaraj@gmail.com" 
 
@@ -38,11 +38,11 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0002-5268-6609"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/publication/365686905_ONE-TO-ONE_COMMENSURABILITY_AT_L1_BETWEEN_PLANAR_AND_THREE-_DIMENSIONAL_ANGULAR_FREQUENCIES_IN_THE_PHOTO-GRAVITATIONAL_RESTRICTED_THREE-BODY_PROBLEM_WITH_OBLATENESS"
   scopus           : # URL
   zotero           : # URL
 
@@ -64,9 +64,9 @@ author:
   goodreads        : # Username
   google_plus      : # Username
   keybase          : # Username
-  instagram        : # Username
+  instagram        : "alice.aero"
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "https://www.linkedin.com/in/alice-inbaraj-45b0a219b"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -89,7 +89,7 @@ publication_category:
   manuscripts:
     title: 'Journal Articles'    
   conferences:
-    title: 'Conference Papers'
+    title: 'Physics-Informed Neural Networks for Trajectory Prediction and Uncertainty Quantification in Urban Air Mobility'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
@@ -116,9 +116,9 @@ staticman:
   format                 : "yml"
   moderation             : true
   path                   : "_data/comments/{options.slug}"
-  requiredFields         : ['name', 'email', 'message']
+  requiredFields         : ['Alice Inbaraj', 'aliceinbaraj@gmail.com', 'message']
   transforms:
-    email                : "md5"
+    email                : "aliceinbaraj@gmail.com"
   generatedFields:
     date:
       type               : "date"

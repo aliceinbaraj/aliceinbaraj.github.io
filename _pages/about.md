@@ -20,7 +20,7 @@ My work integrates governing physical laws into machine learning architectures t
 
 ---
 
-### Selected Publications
+### Publications
 1. **Physics-Informed Neural Networks for Trajectory Prediction and Uncertainty Quantification in Urban Air Mobility**  
    *A. Inbaraj, J. Chen* — **Journal of Aerospace Information Systems (JAIS)**, Feb 2026. DOI: `10.2514/1.I011720`
 2. **Physics-Informed Neural Networks for Trajectory Prediction and Uncertainty Quantification in Urban Air Mobility**  
